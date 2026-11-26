@@ -8,6 +8,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.ruben.aplicacioneskk.BoardgamesApp.BoardgamesActivity
+import com.ruben.aplicacioneskk.Examen2023.CalcutreladoraActivity
 import com.ruben.aplicacioneskk.HelloApp.MainActivity
 import com.ruben.aplicacioneskk.ImcApp.ImcActivity
 import com.ruben.aplicacioneskk.MessageApp.MessageActivity
@@ -37,6 +38,9 @@ class MenuActivity : AppCompatActivity() {
 
         var btnReviewApp = findViewById<Button>(R.id.btnRepaso)
         btnReviewApp.setOnClickListener { navigateToReviewApp() }
+
+        var btnCalcutreladora = findViewById<Button>(R.id.btnCalcutreladora)
+        btnCalcutreladora.setOnClickListener { navigateToCalcutreladora() }
     }
 
     private fun navigateToHelloApp() {
@@ -66,6 +70,11 @@ class MenuActivity : AppCompatActivity() {
 
     private fun navigateToReviewApp() {
         var intent = Intent(this, ReviewActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToCalcutreladora() {
+        var intent = Intent(this, CalcutreladoraActivity::class.java)
         startActivity(intent)
     }
 }

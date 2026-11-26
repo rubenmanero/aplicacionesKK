@@ -130,7 +130,6 @@
             android:textSize="36sp"
             android:textStyle="bold"
             android:textColor="@color/examen2023_textcolor"
-            android:checked="true"
             app:buttonTint="@color/examen2023_tv_fondo"/>
 
         <RadioButton
@@ -142,7 +141,6 @@
             android:textSize="36sp"
             android:textStyle="bold"
             android:textColor="@color/examen2023_textcolor"
-            android:checked="true"
             app:buttonTint="@color/examen2023_tv_fondo"/>
 
         <RadioButton
@@ -154,7 +152,6 @@
             android:textSize="36sp"
             android:textStyle="bold"
             android:textColor="@color/examen2023_textcolor"
-            android:checked="true"
             app:buttonTint="@color/examen2023_tv_fondo"/>
 
         <RadioButton
@@ -166,7 +163,6 @@
             android:textSize="36sp"
             android:textStyle="bold"
             android:textColor="@color/examen2023_textcolor"
-            android:checked="true"
             app:buttonTint="@color/examen2023_tv_fondo"/>
 
     </RadioGroup>

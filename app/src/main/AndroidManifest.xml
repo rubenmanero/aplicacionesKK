@@ -64,6 +64,10 @@
             android:name=".Examen2023.CalcutreladoraActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Examen2023.CalcutreladoraResultActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
