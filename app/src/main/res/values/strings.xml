@@ -28,5 +28,15 @@
     <string name="dialog_lcg_category">Living Card Games</string>
     <string name="dialog_legacy_category">Legacy</string>
     <string name="dialog_newgame_button">Nuevo juego</string>
+    <string name="white">Blanco</string>
+    <string name="red">rojo</string>
+    <string name="orange">naranja</string>
+    <string name="yellow">amarillo</string>
+    <string name="green">verde</string>
+    <string name="cyan">Cián</string>
+    <string name="blue">azul</string>
+    <string name="violet">violeta</string>
+    <string name="gray">gris</string>
+    <string name="black">negro</string>
 
 </resources>

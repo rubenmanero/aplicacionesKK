@@ -34,5 +34,15 @@
     <color name="bgapp_cooperative_category">#D016F1</color>
     <color name="bgapp_legacy_category">#EDF351</color>
 
+    <!--ReviewApp-->
+    <color name="review_background">#673AB7</color>
+    <color name="red">#FF0000</color>
+    <color name="violet">#8C00FF</color>
+    <color name="gray">#787878</color>
+    <color name="blue">#001EFF</color>
+    <color name="cyan">#00FFDD</color>
+    <color name="green">#00FF11</color>
+    <color name="yellow">#FFDD00</color>
+    <color name="orange">#FF6F00</color>
 
 </resources>

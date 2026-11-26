@@ -11,19 +11,14 @@ import com.ruben.aplicacioneskk.BoardgamesApp.BoardgamesActivity
 import com.ruben.aplicacioneskk.HelloApp.MainActivity
 import com.ruben.aplicacioneskk.ImcApp.ImcActivity
 import com.ruben.aplicacioneskk.MessageApp.MessageActivity
+import com.ruben.aplicacioneskk.ReviewApp.ReviewActivity
 import com.ruben.aplicacioneskk.SuperheroApp.SuperheroListActivity
 import kotlin.jvm.java
 
 class MenuActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
         setContentView(R.layout.activity_menu)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
-        }
 
         var btnHelloApp = findViewById<Button>(R.id.btnHelloApp)
         btnHelloApp.setOnClickListener { navigateToHelloApp() }
@@ -39,6 +34,9 @@ class MenuActivity : AppCompatActivity() {
 
         var btnSuperheroApp = findViewById<Button>(R.id.btnSuperheroApp)
         btnSuperheroApp.setOnClickListener { navigateToSuperheroApp() }
+
+        var btnReviewApp = findViewById<Button>(R.id.btnRepaso)
+        btnReviewApp.setOnClickListener { navigateToReviewApp() }
     }
 
     private fun navigateToHelloApp() {
@@ -63,6 +61,11 @@ class MenuActivity : AppCompatActivity() {
 
     private fun navigateToSuperheroApp() {
         var intent = Intent(this, SuperheroListActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToReviewApp() {
+        var intent = Intent(this, ReviewActivity::class.java)
         startActivity(intent)
     }
 }
