@@ -44,5 +44,7 @@
     <color name="green">#00FF11</color>
     <color name="yellow">#FFDD00</color>
     <color name="orange">#FF6F00</color>
+    <color name="examen2023_tv_fondo">#96F2FF</color>
+    <color name="examen2023_textcolor">#3F51B5</color>
 
 </resources>
