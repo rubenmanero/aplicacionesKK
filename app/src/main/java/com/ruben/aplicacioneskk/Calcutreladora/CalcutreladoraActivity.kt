@@ -1,4 +1,4 @@
-package com.ruben.aplicacioneskk.Examen2023
+package com.ruben.aplicacioneskk.Calcutreladora
 
 import android.content.Intent
 import android.os.Bundle

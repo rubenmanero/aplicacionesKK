@@ -61,11 +61,27 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".Examen2023.CalcutreladoraActivity"
+            android:name=".Calcutreladora.CalcutreladoraActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".Examen2023.CalcutreladoraResultActivity"
+            android:name=".Calcutreladora.CalcutreladoraResultActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".DotHunter.DotHunterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".IntCalculator.CalculatorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Memory.MemoryActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".TicTacToe.TicTacToeActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

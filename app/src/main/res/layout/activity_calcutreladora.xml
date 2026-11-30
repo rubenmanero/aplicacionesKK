@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".Examen2023.CalcutreladoraActivity">
+    tools:context=".Calcutreladora.CalcutreladoraActivity">
 
     <TextView android:id="@+id/tvTitle"
         android:layout_width="match_parent"
@@ -38,7 +38,7 @@
         android:layout_width="60dp"
         android:layout_height="60dp"
         app:cardCornerRadius="12dp"
-        app:cardBackgroundColor="@color/examen2023_tv_fondo"
+        app:cardBackgroundColor="@color/calcutreladora_fondo"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tv1"
@@ -71,7 +71,7 @@
         android:layout_width="60dp"
         android:layout_height="60dp"
         app:cardCornerRadius="12dp"
-        app:cardBackgroundColor="@color/examen2023_tv_fondo"
+        app:cardBackgroundColor="@color/calcutreladora_fondo"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tv2"
@@ -117,9 +117,9 @@
             android:text="+"
             android:textSize="36sp"
             android:textStyle="bold"
-            android:textColor="@color/examen2023_textcolor"
+            android:textColor="@color/calcutreladora_texto"
             android:checked="true"
-            app:buttonTint="@color/examen2023_tv_fondo"/>
+            app:buttonTint="@color/calcutreladora_fondo"/>
 
         <RadioButton
             android:id="@+id/rbMenos"
@@ -129,8 +129,8 @@
             android:text="-"
             android:textSize="36sp"
             android:textStyle="bold"
-            android:textColor="@color/examen2023_textcolor"
-            app:buttonTint="@color/examen2023_tv_fondo"/>
+            android:textColor="@color/calcutreladora_texto"
+            app:buttonTint="@color/calcutreladora_fondo"/>
 
         <RadioButton
             android:id="@+id/rbPor"
@@ -140,8 +140,8 @@
             android:text="x"
             android:textSize="36sp"
             android:textStyle="bold"
-            android:textColor="@color/examen2023_textcolor"
-            app:buttonTint="@color/examen2023_tv_fondo"/>
+            android:textColor="@color/calcutreladora_texto"
+            app:buttonTint="@color/calcutreladora_fondo"/>
 
         <RadioButton
             android:id="@+id/rbEntre"
@@ -151,8 +151,8 @@
             android:text="/"
             android:textSize="36sp"
             android:textStyle="bold"
-            android:textColor="@color/examen2023_textcolor"
-            app:buttonTint="@color/examen2023_tv_fondo"/>
+            android:textColor="@color/calcutreladora_texto"
+            app:buttonTint="@color/calcutreladora_fondo"/>
 
         <RadioButton
             android:id="@+id/rbResto"
@@ -162,8 +162,8 @@
             android:text="%"
             android:textSize="36sp"
             android:textStyle="bold"
-            android:textColor="@color/examen2023_textcolor"
-            app:buttonTint="@color/examen2023_tv_fondo"/>
+            android:textColor="@color/calcutreladora_texto"
+            app:buttonTint="@color/calcutreladora_fondo"/>
 
     </RadioGroup>
 
@@ -176,7 +176,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:cardBackgroundColor="@color/examen2023_textcolor">
+        app:cardBackgroundColor="@color/calcutreladora_texto">
 
         <TextView
             android:layout_width="match_parent"

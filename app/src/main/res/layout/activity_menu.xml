@@ -84,7 +84,7 @@
             android:id="@+id/btnRepaso"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="280dp"
+            android:layout_marginTop="20dp"
             android:text="Repaso"
             android:textSize="25sp"
             android:textColor="@color/black"
@@ -98,6 +98,54 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:text="Calcutreladora"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            android:fontFamily="serif-monospace"
+            android:textStyle="bold"
+            android:backgroundTint="#1E7C1E" />
+
+        <Button
+            android:id="@+id/btnDotHunter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="DotHunter"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            android:fontFamily="serif-monospace"
+            android:textStyle="bold"
+            android:backgroundTint="#1E7C1E" />
+
+        <Button
+            android:id="@+id/btnMemory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Memory"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            android:fontFamily="serif-monospace"
+            android:textStyle="bold"
+            android:backgroundTint="#1E7C1E" />
+
+        <Button
+            android:id="@+id/btnTicTacToe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Tic Tac Toe"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            android:fontFamily="serif-monospace"
+            android:textStyle="bold"
+            android:backgroundTint="#1E7C1E" />
+
+        <Button
+            android:id="@+id/btnIntCalculator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="IntCalculator"
             android:textSize="25sp"
             android:textColor="@color/black"
             android:fontFamily="serif-monospace"

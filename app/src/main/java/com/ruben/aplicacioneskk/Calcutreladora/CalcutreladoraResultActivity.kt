@@ -1,4 +1,4 @@
-package com.ruben.aplicacioneskk.Examen2023
+package com.ruben.aplicacioneskk.Calcutreladora
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
