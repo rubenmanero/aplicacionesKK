@@ -55,7 +55,7 @@ class SuperheroListActivity : AppCompatActivity() {
     }
 
     private fun searchByName(query: String) {
-        binding.searchView.isVisible = true
+        binding.progressBar.isVisible = true
         CoroutineScope(Dispatchers.IO).launch {
             val myResponse: Response<SuperheroDataResponse> =
                 retrofit.create(ApiService::class.java).getSuperheroes(query)
@@ -65,7 +65,10 @@ class SuperheroListActivity : AppCompatActivity() {
                 val response: SuperheroDataResponse? = myResponse.body()
                 if(response != null) {
                     Log.i("Cuerpo de la consulta", response.toString())
-                    runOnUiThread { binding.searchView.isVisible = false }
+                    runOnUiThread {
+                        adapter.updateList(response.superheroes)
+                        binding.progressBar.isVisible = false
+                    }
                 }
             } else {
                 Log.i("Consulta", "No funciona :(")

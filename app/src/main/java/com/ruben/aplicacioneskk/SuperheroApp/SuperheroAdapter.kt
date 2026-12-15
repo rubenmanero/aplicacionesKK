@@ -6,6 +6,12 @@ import androidx.recyclerview.widget.RecyclerView
 import com.ruben.aplicacioneskk.R
 
 class SuperheroAdapter (var superheroes: List<SuperheroItemResponse> = emptyList()): RecyclerView.Adapter<SuperheroViewHolder>() {
+
+    fun updateList(list: List<SuperheroItemResponse>) {
+        superheroes = list
+        notifyDataSetChanged()
+    }
+
     override fun onCreateViewHolder(
         parent: ViewGroup,
         viewType: Int
