@@ -2,18 +2,21 @@ package com.ruben.aplicacioneskk.SuperheroApp
 
 import android.os.Bundle
 import android.util.Log
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.SearchView
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
+import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.ruben.aplicacioneskk.R
 import com.ruben.aplicacioneskk.databinding.ActivitySuperheroListBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import retrofit2.Response
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
@@ -75,6 +78,31 @@ class SuperheroListActivity : AppCompatActivity() {
             }
         }
     }
+
+//    private fun searchByName(query: String) {
+//        val apiService = retrofit.create(ApiService::class.java)
+//        binding.progressBar.isVisible = true
+//        lifecycleScope.launch {
+//            try {
+//                val myResponse = withContext(Dispatchers.IO) {
+//                    apiService.getSuperheroes(query)
+//                }
+//                val body = myResponse.body()
+//                if (myResponse.isSuccessful && body != null) {
+//                    // "results" viene null si no hay coincidencias
+//                    adapter.updateList(body.superheroes.orEmpty())
+//                } else {
+//                    Log.i("Consulta", "No funciona :(")
+//                }
+//            } catch (e: Exception) {
+//                Log.e("Consulta", "Error: ${e.javaClass.simpleName} - ${e.message}")
+//                e.printStackTrace()
+//                Toast.makeText(this@SuperheroListActivity, "Error de conexión", Toast.LENGTH_SHORT).show()
+//            } finally {
+//                binding.progressBar.isVisible = false
+//            }
+//        }
+//    }
 
     private fun getRetrofit(): Retrofit {
         return Retrofit
